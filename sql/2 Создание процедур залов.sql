@@ -1,7 +1,7 @@
 USE cinema;
 
 DELIMITER //
-
+DROP PROCEDURE IF EXISTS GenerateHall1;
 CREATE PROCEDURE GenerateHall1()
 BEGIN
     DECLARE seatSize INT DEFAULT 37;
@@ -55,7 +55,7 @@ BEGIN
         SET r = r + 1;
     END WHILE;
 END //
-
+DROP PROCEDURE IF EXISTS GenerateHall2;
 CREATE PROCEDURE GenerateHall2()
 BEGIN
     DECLARE seatSize INT DEFAULT 37;
@@ -111,7 +111,7 @@ BEGIN
         SET r = r + 1;
     END WHILE;
 END //
-
+DROP PROCEDURE IF EXISTS GenerateHall3;
 CREATE PROCEDURE GenerateHall3()
 BEGIN
     DECLARE seatSize INT DEFAULT 37;
