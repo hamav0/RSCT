@@ -1,0 +1,15 @@
+User-agent: *
+Allow: /index.php
+Allow: /release.php
+Allow: /hall.php
+Disallow: /api/
+Disallow: /profile.php
+Disallow: /login.php
+Disallow: /register.php
+Disallow: /logout.php
+Disallow: /guard.php
+Disallow: /db.php
+Disallow: /seed_sessions.php
+Disallow: /test_connection.php
+
+Sitemap: http://RSCT.ru/sitemap.xml
