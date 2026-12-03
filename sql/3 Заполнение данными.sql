@@ -62,3 +62,8 @@ INSERT INTO session_policies (session_id, policy_id) VALUES
 (3, 2),
 (4, 2),
 (5, 3);
+
+DELIMITER ;
+CALL GenerateHall1();
+CALL GenerateHall2();
+CALL GenerateHall3();
